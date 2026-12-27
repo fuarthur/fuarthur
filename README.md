@@ -8,7 +8,7 @@ I study **Computer Science + Education** at the University of Illinois Urbana-Ch
 
 ### What if you don't know the right search terms?
 
-Try `autograder abruptly stops processing` in [Course Discussion Search](https://github.com/fuarthur/cs410-course-discussion-search). The semantic model finds a thread titled *check50 returns unexpected end of input*. On 40 questions that forum users marked as duplicates, hybrid search ranked the linked original in the top five 28 times.
+Try `autograder abruptly stops processing` in [Course Discussion Search](https://github.com/fuarthur/cs410-course-discussion-search). The semantic model finds a thread titled *check50 returns unexpected end of input*. On 40 questions that forum users marked as duplicates, hybrid search ranked the linked thread in the top five 28 times.
 
 [Try the offline build](https://github.com/fuarthur/cs410-course-discussion-search/releases/tag/v2.0.0) &nbsp; · &nbsp; [Replay all five ranking methods](https://github.com/fuarthur/cs410-course-discussion-search#replay-the-duplicate-title-study)
 
@@ -29,3 +29,9 @@ For [OtherWise](https://github.com/fuarthur/otherwise-clients), I built a route 
 - **Android** · I added offline topic search and synchronized chat previews to [LinkMe](https://github.com/fuarthur/linkme). Try typing `sao paulo` to find São Paulo. [See how the index handles accents](https://github.com/fuarthur/linkme/blob/main/docs/wiki-topic-library.md#check-search-without-accents). I also rebuilt [TimeSync EduAlert](https://github.com/fuarthur/TimeSync_EduAlert_V2) in Kotlin.
 - **iFLYTEK** · During my product management internship, I built a PyTorch prototype to study responses to green spaces and wrote Java APIs for a teacher education platform.
 - **Research** · I published a [review of AI in mathematics education](https://doi.org/10.54254/2755-2721/37/20230476) as Ao Fu in *Applied and Computational Engineering*.
+
+## AI-assisted local prototypes
+
+- [SeatRelay](https://github.com/fuarthur/seatrelay) runs an office-hours queue in Go and SQLite. In a test with 32 simultaneous requests for the last seat, the queue issued one reservation and 31 waitlist tickets.
+- [PairMargin](https://github.com/fuarthur/pairmargin) lets two readers edit the same note offline. When they reconnect, they can compare and merge both versions without losing the original text.
+- [Weektrace](https://github.com/fuarthur/weektrace) forecasts daily course clicks a week ahead. Ridge regression was more accurate than reusing last week's counts on 16 of 22 course runs. In the final week, the simpler method won overall.
