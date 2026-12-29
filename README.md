@@ -4,6 +4,17 @@ I study **Computer Science + Education** at the University of Illinois Urbana-Ch
 
 [LinkedIn](https://www.linkedin.com/in/arthur-fu/) &nbsp; · &nbsp; [Email](mailto:artcgb01@gmail.com) &nbsp; · &nbsp; [ORCID](https://orcid.org/0009-0003-9117-6465)
 
+## Six demos you can try in your browser
+
+I built these projects with AI assistance. Choose a project name to open the demo. No sign-in needed.
+
+- [TraceTide](https://fuarthur.github.io/tracetide/) · Follow a slow library hold through recorded traces. Find the delay before the retry. [Code](https://github.com/fuarthur/tracetide)
+- [RowSignal](https://fuarthur.github.io/rowsignal/) · Fix a bike dock code. Trace the new trip count to its source rows and replay a late file. [Code](https://github.com/fuarthur/rowsignal)
+- [TilePress](https://fuarthur.github.io/tilepress/) · Switch to random noise. See why a lossless file can exceed the raw pixel size. [Code](https://github.com/fuarthur/tilepress)
+- [SeatRelay](https://fuarthur.github.io/seatrelay/) · Retry a booking after a lost reply. In a local Go test, 32 requests for one seat produced one booking and 31 waitlist tickets. [Code](https://github.com/fuarthur/seatrelay)
+- [PairMargin](https://fuarthur.github.io/pairmargin/) · Merge two readers' offline edits on one device. Open the history to find both versions. [Code](https://github.com/fuarthur/pairmargin)
+- [Weektrace](https://fuarthur.github.io/weektrace/) · Change the forecast mix. Ridge regression beat repeating the previous week in 16 of 22 course runs, yet had higher error in the final week overall. [Code](https://github.com/fuarthur/weektrace)
+
 ## Three problems I've worked on
 
 ### What if you don't know the right search terms?
@@ -29,9 +40,3 @@ For [OtherWise](https://github.com/fuarthur/otherwise-clients), I built a route 
 - **Android** · I added offline topic search and synchronized chat previews to [LinkMe](https://github.com/fuarthur/linkme). Try typing `sao paulo` to find São Paulo. [See how the index handles accents](https://github.com/fuarthur/linkme/blob/main/docs/wiki-topic-library.md#check-search-without-accents). I also rebuilt [TimeSync EduAlert](https://github.com/fuarthur/TimeSync_EduAlert_V2) in Kotlin.
 - **iFLYTEK** · During my product management internship, I built a PyTorch prototype to study responses to green spaces and wrote Java APIs for a teacher education platform.
 - **Research** · I published a [review of AI in mathematics education](https://doi.org/10.54254/2755-2721/37/20230476) as Ao Fu in *Applied and Computational Engineering*.
-
-## AI-assisted local prototypes
-
-- [SeatRelay](https://github.com/fuarthur/seatrelay) runs an office-hours queue in Go and SQLite. In a test with 32 simultaneous requests for the last seat, the queue issued one reservation and 31 waitlist tickets.
-- [PairMargin](https://github.com/fuarthur/pairmargin) lets two readers edit the same note offline. When they reconnect, they can compare and merge both versions without losing the original text.
-- [Weektrace](https://github.com/fuarthur/weektrace) forecasts daily course clicks a week ahead. Ridge regression was more accurate than reusing last week's counts on 16 of 22 course runs. In the final week, the simpler method won overall.
